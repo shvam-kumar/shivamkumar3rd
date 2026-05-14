@@ -1,0 +1,36 @@
+#body1{
+    background-color: orange;
+  
+}
+.head{
+    color: darkblue;
+   
+}
+#bgline{
+    background-color: aqua;
+}
+#head2{
+    color: red;
+}
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+#para3{
+    color: black;
+    font-size: 25px;
+}
+a{
+    background-color:yellow;
+}
+ul li:nth-child(2) a{
+   background-color: red;
+}
+ol li:nth-child(2){
+    color: blue;
+}
+ol li:nth-child(3){
+    color: red;
+}
